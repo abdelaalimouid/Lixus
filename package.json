@@ -1,0 +1,32 @@
+{
+  "name": "lixus-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "handshake": "node src/test-handshake.js",
+    "verdict": "node src/test-verdict.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "skincare",
+    "fraud-detection",
+    "ai-agent"
+  ],
+  "author": "Lixus Team",
+  "license": "ISC",
+  "description": "Cognitive Commerce Agent for retail security — DeveloperWeek 2026",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.13.5",
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "google-auth-library": "^10.5.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.0.2",
+    "sharp": "^0.34.5",
+    "zod": "^4.3.6"
+  }
+}
