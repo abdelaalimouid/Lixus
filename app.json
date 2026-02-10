@@ -1,29 +1,95 @@
 {
   "expo": {
-    "name": "lixus-app",
+    "name": "Lixus",
     "slug": "lixus-app",
+    "scheme": "lixus",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0a0a0f"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lixus.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Lixus needs camera access to scan your face for skin analysis.",
+        "NSPhotoLibraryUsageDescription": "Lixus needs photo library access to select a face photo for skin analysis."
+      }
     },
     "android": {
+      "package": "com.lixus.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#0a0a0f"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "CAMERA"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "lixus"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        },
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "com.googleusercontent.apps.591414526528-u0i222br54ogr2lss0350381kaq7a0a2"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "googleClientId": "591414526528-s4uep0c3i52nqi5cjpo9mspov8eseu1r.apps.googleusercontent.com"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0a0a0f",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Lixus needs camera access to scan your face for skin analysis.",
+          "photosPermission": "Lixus needs photo library access to select a face photo."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Lixus Live Sentry needs camera access to analyze your skin in real-time."
+        }
+      ],
+      "expo-web-browser"
+    ]
   }
 }
