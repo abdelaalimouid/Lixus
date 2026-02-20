@@ -19,7 +19,10 @@ uploads/*
 *.log
 npm-debug.log*
 yarn-debug.log*
-
+# ── Test artefacts ───────────────────────────────────
+test_face*.jpg
+test_face*.png
+test_face*.webp
 # ── macOS ────────────────────────────────────────────────────
 .DS_Store
 .AppleDouble
